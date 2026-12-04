@@ -1,0 +1,23 @@
+{
+  "python": "3.10.0",
+  "implementation": "CPython",
+  "os": "Windows-10-10.0.26300-SP0",
+  "cpu": "AMD Ryzen 5 5500GT with Radeon Graphics",
+  "logical_cpus": 12,
+  "started_utc": "2026-12-04T17:42:14.522024+00:00",
+  "duration": 1.5,
+  "repeats": 3,
+  "seed": 42,
+  "mode": "Counter",
+  "algorithms": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06"
+  ],
+  "scenarios": [
+    "EXP01"
+  ]
+}
